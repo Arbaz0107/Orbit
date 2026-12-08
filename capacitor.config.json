@@ -1,0 +1,9 @@
+{
+  "appId": "com.cmaprep.pro",
+  "appName": "CMA Orbit",
+  "webDir": "www",
+  "backgroundColor": "#E4572E",
+  "android": {
+    "backgroundColor": "#E4572E"
+  }
+}
